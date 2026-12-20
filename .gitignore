@@ -4,7 +4,7 @@ src-tauri/target/
 src-tauri/gen/android/
 releases/*.apk
 releases/*.idsig
-build-variantA*.log
+build*.log
 tauri-android-help.txt
 *.jks
 *.keystore
