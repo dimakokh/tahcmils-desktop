@@ -1,11 +1,9 @@
 ﻿node_modules/
 src-tauri/target/
-src-tauri/gen/android/.gradle/
-src-tauri/gen/android/build/
-src-tauri/gen/android/app/build/
-src-tauri/gen/android/app/.tauri/
-src-tauri/gen/android/.tauri/
-src-tauri/gen/android/local.properties
+# Android WebView shell lives in dimakokh/tahcmils-webapk
+src-tauri/gen/android/
+releases/*.apk
+releases/*.idsig
 build-variantA*.log
 tauri-android-help.txt
 *.jks

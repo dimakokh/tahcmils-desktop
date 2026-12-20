@@ -50,3 +50,9 @@ npm run tauri dev -- --target x86_64-pc-windows-gnu
 - WebSocket (`wss://slimchat.me/ws`) идёт через WebView2 напрямую, без подмены.
   Ghost-режим умеет polling, если socket недоступен.
 - Для реальной работы MilsAnon нужен доступ к `https://api.mail.tm` (IPv4).
+
+## Repositories
+- Desktop (this repo): Windows installers in `releases/` (`*.exe` / `*.msi`) + Tauri sources.
+- Android WebView shell: https://github.com/dimakokh/tahcmils-webapk
+- Native Android app: https://github.com/dimakokh/tahcmils-android
+
